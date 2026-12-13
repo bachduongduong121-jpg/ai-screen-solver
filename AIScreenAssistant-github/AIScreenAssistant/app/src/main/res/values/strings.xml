@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">AI Screen Solver</string>
+    <string name="accessibility_service_label">AI Screen Solver - Tự động chọn đáp án</string>
+    <string name="accessibility_service_description">Cho phép AI Screen Solver tự động chạm vào đáp án đúng trên màn hình sau khi phân tích.</string>
+</resources>
